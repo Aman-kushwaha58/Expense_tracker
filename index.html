@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <h1>Daily Expense Tracker</h1>
+    <input type="date" id="date">
+    <br><br>
+
+    <input type="text" id="title" placeholder="Expense name">
+    <br><br>
+
+    <input type="number" id="amount" placeholder="Amount">
+    <br><br>
+
+    <button onclick="addExpense()">Add Expense</button>
+
+    <h2>Total: ₹ <span id="total">0</span></h2>
+
+    <ul id="expenseList"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
